@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kompletní knihovna Hliněných projektů</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* HUB DE ENTREGA: la única URL que recibe el comprador. Sin OTOs, sin contactos, noindex. */
+:root{--bg:#FDF8F2;--paper:#FFFFFF;--ink:#1A0F08;--ink-soft:#5B4A3F;--accent:#C8722A;--accent-dark:#1E0E07;--line:#E9DFD3}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:'Inter',-apple-system,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Poppins',Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(160deg,var(--accent-dark),var(--accent));color:var(--paper);padding:48px 0 64px;text-align:center}
+.hero .kicker{display:inline-block;border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:5px 14px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:clamp(28px,6vw,48px);margin-bottom:10px}
+.hero p{font-size:18px;opacity:.93;max-width:640px;margin:0 auto}
+.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+.stats span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:8px 16px;font-weight:700;font-size:15px}
+.core{position:relative;margin:-36px auto 36px;background:var(--paper);border:2px solid var(--accent);border-radius:20px;padding:26px;display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:center;box-shadow:0 18px 40px rgba(0,0,0,.10)}
+.core img{width:100%;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.18);display:block}
+.core .ph{aspect-ratio:2/3;border-radius:10px;background:linear-gradient(160deg,var(--accent),var(--accent-dark))}
+.tag{display:inline-block;background:var(--accent);color:var(--paper);border-radius:99px;padding:4px 12px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.core h2{font-size:clamp(22px,4vw,32px);margin-bottom:8px}
+.core p{color:var(--ink-soft);margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border-radius:12px;background:var(--accent);color:var(--paper);font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 4px 0 var(--accent-dark)}
+.btn:hover{filter:brightness(1.05)}
+.sec{margin:0 0 40px}
+.sec h2{font-size:clamp(22px,4vw,30px);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px;text-decoration:none;transition:transform .12s,border-color .12s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.card .n{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.card h3{font-size:19px}
+.card p{color:var(--ink-soft);font-size:15px;flex:1}
+.card .go{font-weight:800;color:var(--accent-dark)}
+.card .btn{width:100%;min-height:46px;padding:10px 16px;font-size:16px}
+.acciones{display:inline-flex;flex-direction:column;align-items:stretch}
+.card .acciones{display:flex}
+.ver{display:block;margin-top:10px;font-weight:800;color:var(--accent-dark);text-decoration:none;text-align:center}
+.card .ver{margin-top:8px}
+.pasos{counter-reset:p;list-style:none;display:grid;gap:10px}
+.pasos li{counter-increment:p;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 58px;position:relative}
+.pasos li::before{content:counter(p);position:absolute;left:14px;top:12px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-weight:800;display:flex;align-items:center;justify-content:center}
+.foot{text-align:center;color:var(--ink-soft);font-size:13px;padding:10px 0 40px}
+@media (max-width:640px){.core{grid-template-columns:1fr;text-align:center;padding:20px}.core img,.core .ph{max-width:170px;margin:0 auto}.btn{width:100%}.acciones{display:flex}}
+.hero{background:linear-gradient(160deg,#1E0E07,#3D2010)}.top{background:#1E0E07}.btn,.btn.primary{background:#C8722A;color:#fff}.btn:hover{background:#B5641F;filter:none}.tag,.kicker{background:#C8722A;color:#fff}.card .n{color:#C8722A}.ver,.card .go,.btn.ghost{color:#9A5216}.pasos li::before{background:#C8722A}</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">Vítej v knihovně Hliněné projekty</span>
+    <h1>Kompletní knihovna Hliněných projektů</h1>
+    <p>154 keramických šablon ve skutečné velikosti v 5 kolekcích, k tomu 5 bonusů a komerční licence. Stáhni si je, vytiskni na 100 % a začni tvořit.</p>
+    <div class="stats"><span>154 šablon v měřítku 1:1</span><span>5 kolekcí</span><span>5 bonusů</span></div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="sec" style="margin-top:32px"><h2>5 kolekcí</h2><div class="grid"><div class="card"><span class="n">Kolekce 1 · 70 projektů</span><h3>Kuchyně</h3><p>Hrnky, velké hrnky, misky, talíře, čajové konvice a dózy na stůl i do spíže.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/b9n5gy9fdj/hlinene-projekty-kuchyne-A4.pdf" download>⬇ Stáhnout PDF</a><a class="btn" style="margin-top:8px" href="../../hlinene-projekty/b9n5gy9fdj/hlinene-projekty-kuchyne-Letter.pdf" download>⬇ Formát US Letter</a><a class="ver" href="../../hlinene-projekty/b9n5gy9fdj/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><span class="n">Kolekce 2 · 31 projektů</span><h3>Domov</h3><p>Koupelna, pracovní stůl, šperky a dílna: stojánky na tužky, krabičky, misky na drobnosti, stojánek na telefon.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/4ayp22vb7k/hlinene-projekty-domov-A4.pdf" download>⬇ Stáhnout PDF</a><a class="btn" style="margin-top:8px" href="../../hlinene-projekty/4ayp22vb7k/hlinene-projekty-domov-Letter.pdf" download>⬇ Formát US Letter</a><a class="ver" href="../../hlinene-projekty/4ayp22vb7k/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><span class="n">Kolekce 3 · 26 projektů</span><h3>Vázy</h3><p>Stolní vázy, láhve a baňaté láhve, vázičky na jeden květ a úzké vázy na větvičku.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/gfis1srib3/hlinene-projekty-vazy-A4.pdf" download>⬇ Stáhnout PDF</a><a class="btn" style="margin-top:8px" href="../../hlinene-projekty/gfis1srib3/hlinene-projekty-vazy-Letter.pdf" download>⬇ Formát US Letter</a><a class="ver" href="../../hlinene-projekty/gfis1srib3/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><span class="n">Kolekce 4 · 16 projektů</span><h3>Květináče</h3><p>Květináčky, závěsné a nástěnné květináče, nádobky na řízky a truhlíky.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/qv49b2thkp/hlinene-projekty-kvetinace-A4.pdf" download>⬇ Stáhnout PDF</a><a class="btn" style="margin-top:8px" href="../../hlinene-projekty/qv49b2thkp/hlinene-projekty-kvetinace-Letter.pdf" download>⬇ Formát US Letter</a><a class="ver" href="../../hlinene-projekty/qv49b2thkp/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><span class="n">Kolekce 5 · 11 projektů</span><h3>Osvětlení</h3><p>Děrované lucerny, nástěnná světla a svícny.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/vbkg2cbo5e/hlinene-projekty-osvetleni-A4.pdf" download>⬇ Stáhnout PDF</a><a class="btn" style="margin-top:8px" href="../../hlinene-projekty/vbkg2cbo5e/hlinene-projekty-osvetleni-Letter.pdf" download>⬇ Formát US Letter</a><a class="ver" href="../../hlinene-projekty/vbkg2cbo5e/" target="_blank" rel="noopener">Otevřít →</a></div></div></div></section>
+  <section class="sec"><h2>Tvých 5 bonusů, licence a archy A1</h2><div class="grid"><div class="card"><span class="n">Bonus č. 1</span><h3>Příručka ručního modelování</h3><p>Techniky z plátů, z válečků a technikou mačkání, spoje, sušení, výpal a glazování.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/nqhzn31qzy/prirucka-rucniho-modelovani.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../hlinene-projekty/nqhzn31qzy/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><span class="n">Bonus č. 2</span><h3>Deník výpalů a pece</h3><p>Karty na zápis pece, hlíny, glazury, kužele, výsledků a změn u každého výpalu.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/u3jgwew628/denik-vypalu-a-pece.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../hlinene-projekty/u3jgwew628/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><span class="n">Bonus č. 3</span><h3>Plánovač projektů</h3><p>Stránky na plánování, skici a zápis zkoušek a výsledků, od nápadu po poslední výpal.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/pukf6x85c3/planovac-projektu.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../hlinene-projekty/pukf6x85c3/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><span class="n">Bonus č. 4</span><h3>Pravítko smrštění</h3><p>Pravítka A4 k tisku pro 10 % a 12 % v centimetrech a palcích, v PDF, SVG a JPG.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/giu1c11144/pravitko-smrsteni.pdf" download>⬇ Stáhnout PDF</a><a class="btn" style="margin-top:8px" href="../../hlinene-projekty/giu1c11144/pravitko-smrsteni-svg-jpg.zip" download>⬇ SVG a JPG (zip)</a><a class="ver" href="../../hlinene-projekty/giu1c11144/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><span class="n">Bonus č. 5</span><h3>Kalkulačka smrštění hlíny</h3><p>12 stran k tisku, na kterých vyzkoušíš, spočítáš a zapíšeš smrštění své keramické hmoty.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/si24vsazg7/kalkulacka-smrsteni-hliny.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../hlinene-projekty/si24vsazg7/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><span class="n">Součást balíčku</span><h3>Komerční licence pro tvůrce</h3><p>Co můžeš dělat se šablonami: vyrábět a prodávat své keramické kusy.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/np3ekwg4tj/komercni-licence-pro-tvurce.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../hlinene-projekty/np3ekwg4tj/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><span class="n">Pro velkoformátový tisk</span><h3>Archy A1 · celé díly</h3><p>Jeden arch A1 na každý projekt, se všemi díly vcelku bez spojů: k tisku v copy centru.</p><div class="acciones"><a class="btn" href="../../hlinene-projekty/ylulxbmkzl/hlinene-projekty-archy-A1.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../hlinene-projekty/ylulxbmkzl/" target="_blank" rel="noopener">Otevřít →</a></div></div></div></section>
+  <section class="sec"><h2>Další krok</h2><ol class="pasos"><li>Ulož si tuto stránku do záložek: je to tvůj doživotní přístup.</li><li>Stáhni si kolekci, která tě zajímá, ve formátu A4 (nebo US Letter) a Pravítko smrštění.</li><li>Tiskni na 100 % / Skutečná velikost a pravítkem zkontroluj pruh 100 mm na každém archu.</li><li>Začni projektem „Začátečník“ a při práci si čti Příručku ručního modelování.</li></ol></section>
+  <p class="foot">Pro osobní použití: šablony se nesdílejí ani nepřeprodávají. Keramické kusy, které vyrobíš, prodávat můžeš (viz licence).</p>
+</main>
+</body>
+</html>
