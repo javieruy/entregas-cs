@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Vizuální atlas spoušťových bodů</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* HUB DE ENTREGA: la única URL que recibe el comprador. Sin OTOs, sin contactos, noindex. */
+:root{--bg:#f6f8fa;--paper:#ffffff;--ink:#1d2733;--ink-soft:#566273;--accent:#d0473a;--accent-dark:#173f5f;--line:#d3dfea}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:'Inter',-apple-system,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Inter',Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(160deg,var(--accent-dark),var(--accent));color:var(--paper);padding:48px 0 64px;text-align:center}
+.hero .kicker{display:inline-block;border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:5px 14px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:clamp(28px,6vw,48px);margin-bottom:10px}
+.hero p{font-size:18px;opacity:.93;max-width:640px;margin:0 auto}
+.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+.stats span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:8px 16px;font-weight:700;font-size:15px}
+.core{position:relative;margin:-36px auto 36px;background:var(--paper);border:2px solid var(--accent);border-radius:20px;padding:26px;display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:center;box-shadow:0 18px 40px rgba(0,0,0,.10)}
+.core img{width:100%;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.18);display:block}
+.core .ph{aspect-ratio:2/3;border-radius:10px;background:linear-gradient(160deg,var(--accent),var(--accent-dark))}
+.tag{display:inline-block;background:var(--accent);color:var(--paper);border-radius:99px;padding:4px 12px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.core h2{font-size:clamp(22px,4vw,32px);margin-bottom:8px}
+.core p{color:var(--ink-soft);margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border-radius:12px;background:var(--accent);color:var(--paper);font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 4px 0 var(--accent-dark)}
+.btn:hover{filter:brightness(1.05)}
+.sec{margin:0 0 40px}
+.sec h2{font-size:clamp(22px,4vw,30px);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px;text-decoration:none;transition:transform .12s,border-color .12s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.card .n{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.card h3{font-size:19px}
+.card p{color:var(--ink-soft);font-size:15px;flex:1}
+.card .go{font-weight:800;color:var(--accent-dark)}
+.card .btn{width:100%;min-height:46px;padding:10px 16px;font-size:16px}
+.acciones{display:inline-flex;flex-direction:column;align-items:stretch}
+.card .acciones{display:flex}
+.ver{display:block;margin-top:10px;font-weight:800;color:var(--accent-dark);text-decoration:none;text-align:center}
+.card .ver{margin-top:8px}
+.pasos{counter-reset:p;list-style:none;display:grid;gap:10px}
+.pasos li{counter-increment:p;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 58px;position:relative}
+.pasos li::before{content:counter(p);position:absolute;left:14px;top:12px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-weight:800;display:flex;align-items:center;justify-content:center}
+.foot{text-align:center;color:var(--ink-soft);font-size:13px;padding:10px 0 40px}
+@media (max-width:640px){.core{grid-template-columns:1fr;text-align:center;padding:20px}.core img,.core .ph{max-width:170px;margin:0 auto}.btn{width:100%}.acciones{display:flex}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">Vítej · Vizuální atlas spoušťových bodů</span>
+    <h1>Vizuální atlas spoušťových bodů</h1>
+    <p>Tady je všechno z tvého nákupu. Stáhni si soubory PDF do telefonu, tabletu nebo počítače a pokud je chceš mít na papíře, vytiskni si je.</p>
+    <div class="stats"><span>104 karet</span><span>6 oblastí těla</span><span>5 bonusů</span></div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="sec" style="margin-top:32px"><h2>Atlas</h2><div class="grid"><div class="card"><img class="mini" src="img/atlas.webp" alt="Vizuální atlas spoušťových bodů" loading="lazy"><span class="n">Celý atlas · 117 stran</span><h3>Vizuální atlas spoušťových bodů</h3><p>Všech 104 karet v jednom souboru, s obsahem a česko-latinským rejstříkem.</p><div class="acciones"><a class="btn" href="../../vizualni-atlas-spoustovych-bodu/ul7g432rns/vizualni-atlas-spoustovych-bodu.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../vizualni-atlas-spoustovych-bodu/ul7g432rns/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="img/oblast-1.webp" alt="Hlava, obličej a čelist" loading="lazy"><span class="n">1. oblast · karty 1–10</span><h3>Hlava, obličej a čelist</h3><p>Jen karty této oblasti, když je chceš rychle otevřít v telefonu.</p><div class="acciones"><a class="btn" href="../../1-hlava-oblicej-celist/tretozshmc/1-hlava-oblicej-celist.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../1-hlava-oblicej-celist/tretozshmc/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="img/oblast-2.webp" alt="Šíje a krk" loading="lazy"><span class="n">2. oblast · karty 11–23</span><h3>Šíje a krk</h3><p>Jen karty této oblasti, když je chceš rychle otevřít v telefonu.</p><div class="acciones"><a class="btn" href="../../2-sije-krk/2wql3ynwai/2-sije-krk.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../2-sije-krk/2wql3ynwai/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="img/oblast-3.webp" alt="Ramena, paže, předloktí a ruce" loading="lazy"><span class="n">3. oblast · karty 24–59</span><h3>Ramena, paže, předloktí a ruce</h3><p>Jen karty této oblasti, když je chceš rychle otevřít v telefonu.</p><div class="acciones"><a class="btn" href="../../3-ramena-paze-predlokti-ruce/j7u9kxdluk/3-ramena-paze-predlokti-ruce.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../3-ramena-paze-predlokti-ruce/j7u9kxdluk/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="img/oblast-4.webp" alt="Záda: hrudní a bederní část" loading="lazy"><span class="n">4. oblast · karty 60–70</span><h3>Záda: hrudní a bederní část</h3><p>Jen karty této oblasti, když je chceš rychle otevřít v telefonu.</p><div class="acciones"><a class="btn" href="../../4-zada-hrudni-bederni-cast/t5deulcf3q/4-zada-hrudni-bederni-cast.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../4-zada-hrudni-bederni-cast/t5deulcf3q/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="img/oblast-5.webp" alt="Pánev, kyčle a hýždě" loading="lazy"><span class="n">5. oblast · karty 71–82</span><h3>Pánev, kyčle a hýždě</h3><p>Jen karty této oblasti, když je chceš rychle otevřít v telefonu.</p><div class="acciones"><a class="btn" href="../../5-panev-kycle-hyzde/zuy0oelgmk/5-panev-kycle-hyzde.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../5-panev-kycle-hyzde/zuy0oelgmk/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="img/oblast-6.webp" alt="Stehna, kolena, lýtka, kotníky a chodidla" loading="lazy"><span class="n">6. oblast · karty 83–104</span><h3>Stehna, kolena, lýtka, kotníky a chodidla</h3><p>Jen karty této oblasti, když je chceš rychle otevřít v telefonu.</p><div class="acciones"><a class="btn" href="../../6-stehna-kolena-lytka-kotniky-chodidla/w6a3lk3voe/6-stehna-kolena-lytka-kotniky-chodidla.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../6-stehna-kolena-lytka-kotniky-chodidla/w6a3lk3voe/" target="_blank" rel="noopener">Otevřít →</a></div></div></div></section>
+  <section class="sec"><h2>Tvoje bonusy</h2><div class="grid"><div class="card"><img class="mini" src="img/bonus-1.webp" alt="10minutová rutina pro krk a ramena" loading="lazy"><span class="n">Bonus 1</span><h3>10minutová rutina pro krk a ramena</h3><p>Večerní sled osmi bodů, každý s vyznačeným časem.</p><div class="acciones"><a class="btn" href="../../10minutova-rutina-pro-krk-a-ramena/zs9n7ucxac/1-bonus-10minutova-rutina-krk-ramena.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../10minutova-rutina-pro-krk-a-ramena/zs9n7ucxac/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="img/bonus-2.webp" alt="Mapa bolesti: od bolavého místa ke správné kartě" loading="lazy"><span class="n">Bonus 2</span><h3>Mapa bolesti: od bolavého místa ke správné kartě</h3><p>Označ, kde tě to bolí, a hned uvidíš, kterými kartami začít.</p><div class="acciones"><a class="btn" href="../../mapa-bolesti/rlbpuartl8/2-bonus-mapa-bolesti.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../mapa-bolesti/rlbpuartl8/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="img/bonus-3.webp" alt="Samoošetření míčkem a válcem" loading="lazy"><span class="n">Bonus 3</span><h3>Samoošetření míčkem a válcem</h3><p>25 poloh s tenisovým míčkem, masážním míčkem a válcem.</p><div class="acciones"><a class="btn" href="../../samoosetreni-mickem-a-valcem/uwrgw1qs5p/3-bonus-samoosetreni-mickem-a-valcem.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../samoosetreni-mickem-a-valcem/uwrgw1qs5p/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="img/bonus-4.webp" alt="Deník bolesti a vstupní karta pacienta" loading="lazy"><span class="n">Bonus 4</span><h3>Deník bolesti a vstupní karta pacienta</h3><p>Deník na pět týdnů a vstupní karta k vyplnění pro terapeuta.</p><div class="acciones"><a class="btn" href="../../denik-bolesti-a-vstupni-karta-pacienta/4xy9xyco2m/4-bonus-denik-bolesti-a-vstupni-karta-pacienta.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../denik-bolesti-a-vstupni-karta-pacienta/4xy9xyco2m/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="img/bonus-5.webp" alt="Ergonomie u psacího stolu a poloha při spánku" loading="lazy"><span class="n">Bonus 5</span><h3>Ergonomie u psacího stolu a poloha při spánku</h3><p>Sezení, telefon, zvedání, spánek a polštář: takhle svým svalům ulevíš.</p><div class="acciones"><a class="btn" href="../../ergonomie-u-psaciho-stolu-a-poloha-pri-spanku/60o9om3rft/5-bonus-ergonomie-a-poloha-pri-spanku.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../ergonomie-u-psaciho-stolu-a-poloha-pri-spanku/60o9om3rft/" target="_blank" rel="noopener">Otevřít →</a></div></div></div></section>
+  <section class="sec"><h2>Kde začít?</h2><ol class="pasos"><li>Stáhni si celý atlas (nebo jen PDF oblasti, která tě bolí).</li><li>Přečti si 2. stranu atlasu: jak ho používat a na co si dát pozor.</li><li>Pokud nevíš, kde začít, otevři Mapu bolesti (2. bonus).</li><li>Večer si projdi 10minutovou rutinu pro krk a ramena (1. bonus).</li></ol></section>
+  <p class="foot">Jen pro osobní potřebu. Další prodej a šíření jsou zakázány.</p>
+</main>
+</body>
+</html>
