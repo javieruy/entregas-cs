@@ -1,29 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="cs">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Váš přístup · Expert na Autoklíče</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Expert na Autoklíče</title>
+
 <style>
-  html, body { margin:0; background:#0a0515; color:#fff; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  .wrap { max-width:560px; margin:0 auto; padding:64px 20px; text-align:center; }
-  .badge { display:inline-block; font-size:12px; letter-spacing:.08em; text-transform:uppercase; border:1px solid #2c1d4a; color:#00faff; padding:6px 12px; border-radius:99px; }
-  h1 { font-size:26px; line-height:1.25; margin:18px 0 10px; }
-  p { font-size:17px; line-height:1.55; color:#c9c3d9; }
-  .card { background:#150a28; border:1px solid #2c1d4a; border-radius:16px; padding:18px 20px; margin-top:28px; }
-  .card strong { color:#fff; }
-</style>
+/* HUB DE ENTREGA: la única URL que recibe el comprador. Sin OTOs, sin contactos, noindex. */
+:root{--bg:#0a0515;--paper:#150a28;--ink:#ffffff;--ink-soft:#c9c3d9;--accent:#00faff;--accent-dark:#00843f;--line:#2c1d4a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:'system-ui',-apple-system,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Georgia',Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(160deg,var(--accent-dark),var(--accent));color:var(--paper);padding:48px 0 64px;text-align:center}
+.hero .kicker{display:inline-block;border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:5px 14px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:clamp(28px,6vw,48px);margin-bottom:10px}
+.hero p{font-size:18px;opacity:.93;max-width:640px;margin:0 auto}
+.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+.stats span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:8px 16px;font-weight:700;font-size:15px}
+.core{position:relative;margin:-36px auto 36px;background:var(--paper);border:2px solid var(--accent);border-radius:20px;padding:26px;display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:center;box-shadow:0 18px 40px rgba(0,0,0,.10)}
+.core img{width:100%;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.18);display:block}
+.core .ph{aspect-ratio:2/3;border-radius:10px;background:linear-gradient(160deg,var(--accent),var(--accent-dark))}
+.tag{display:inline-block;background:var(--accent);color:var(--paper);border-radius:99px;padding:4px 12px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.core h2{font-size:clamp(22px,4vw,32px);margin-bottom:8px}
+.core p{color:var(--ink-soft);margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border-radius:12px;background:var(--accent);color:var(--paper);font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 4px 0 var(--accent-dark)}
+.btn:hover{filter:brightness(1.05)}
+.sec{margin:0 0 40px}
+.sec h2{font-size:clamp(22px,4vw,30px);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px;text-decoration:none;transition:transform .12s,border-color .12s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.card .n{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.card h3{font-size:19px}
+.card p{color:var(--ink-soft);font-size:15px;flex:1}
+.card .go{font-weight:800;color:var(--accent-dark)}
+.card .btn{width:100%;min-height:46px;padding:10px 16px;font-size:16px}
+.acciones{display:inline-flex;flex-direction:column;align-items:stretch}
+.card .acciones{display:flex}
+.ver{display:block;margin-top:10px;font-weight:800;color:var(--accent-dark);text-decoration:none;text-align:center}
+.card .ver{margin-top:8px}
+.pasos{counter-reset:p;list-style:none;display:grid;gap:10px}
+.pasos li{counter-increment:p;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 58px;position:relative}
+.pasos li::before{content:counter(p);position:absolute;left:14px;top:12px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-weight:800;display:flex;align-items:center;justify-content:center}
+.foot{text-align:center;color:var(--ink-soft);font-size:13px;padding:10px 0 40px}
+@media (max-width:640px){.core{grid-template-columns:1fr;text-align:center;padding:20px}.core img,.core .ph{max-width:170px;margin:0 auto}.btn{width:100%}.acciones{display:flex}}
+body,h1,h2,h3,.btn{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}.btn{background:#00d26a;color:#000;box-shadow:0 4px 0 #00843f}.card .btn{color:#000}.ver,.acciones .ver{color:#00faff}</style>
 </head>
 <body>
+<header class="hero">
   <div class="wrap">
-    <span class="badge">Nákup potvrzen</span>
-    <h1>Expert na Autoklíče · Od Nuly po Profesionála · 135 Ilustrovaných Karet + 4 Bonusy</h1>
-    <p>Děkujeme! Materiál připravujeme. Vaše soubory se zobrazí na této stránce.</p>
-    <div class="card">
-      <p><strong>Uložte si tento odkaz</strong></p>
-      <p>Adresa této stránky se nezmění. Vraťte se sem a stáhněte si své materiály.</p>
-    </div>
+    <span class="kicker">Váš přístup: Expert na Autoklíče</span>
+    <h1>Expert na Autoklíče</h1>
+    <p>Výnosné řemeslo dnešní doby: staňte se expertem na autoklíče, i když se v autech nevyznáte. Vašich 135 ilustrovaných karet a 4 bonusy na vás čekají v souborech PDF: stáhněte si je, vytiskněte si, co potřebujete, a dejte to do kufříku s nářadím.</p>
+    <div class="stats"><span>135 ilustrovaných karet</span><span>9 modulů</span><span>4 bonusy v balíčku</span><span>Doživotní přístup</span></div>
   </div>
+</header>
+<main class="wrap">
+  <section class="core"><img src="../../expert-na-autoklice/hq7d2mxk9a/portada.jpg" alt="Expert na Autoklíče"><div><span class="tag">Hlavní produkt</span><h2>Expert na Autoklíče</h2><p>135 ilustrovaných technických karet v 9 modulech: od moderního autoklíče přes programování, klonování, diagnostiku a opravy až po práci v souladu se zákonem, k tomu praktický průvodce vybavením, auty a programátorem. K vytištění nebo ke čtení v telefonu.</p><div class="acciones"><a class="btn" href="../../expert-na-autoklice/hq7d2mxk9a/expert-na-autoklice.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../expert-na-autoklice/hq7d2mxk9a/">Otevřít →</a></div></div></section>
+  <section class="sec"><h2>Vaše bonusy</h2><div class="grid"><div class="card"><img class="mini" src="tapa-bonus1-480.webp" alt="50 Začátečnických Chyb při Práci s Autoklíči" loading="lazy"><span class="n">Bonus 1</span><h3>50 Začátečnických Chyb při Práci s Autoklíči</h3><p>50 chyb, kterým je dobré se vyhnout, v 8 částech: od kontrol před zakázkou po bezpečnost a právo.</p><div class="acciones"><a class="btn" href="../../expert-na-autoklice/t4nv8czr2e/bonus-1-50-chyb.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../expert-na-autoklice/t4nv8czr2e/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="tapa-bonus2-480.webp" alt="Sada Kontrolních Seznamů do Dílny" loading="lazy"><span class="n">Bonus 2</span><h3>Sada Kontrolních Seznamů do Dílny</h3><p>Kontrolní seznamy k vytištění pro každou fázi zakázky a k tomu protokol o zakázce a evidence zakázek.</p><div class="acciones"><a class="btn" href="../../expert-na-autoklice/b9wk3fjs6u/bonus-2-kontrolni-seznamy.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../expert-na-autoklice/b9wk3fjs6u/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="tapa-bonus3-480.webp" alt="Průvodce Cenami a Cenovými Nabídkami" loading="lazy"><span class="n">Bonus 3</span><h3>Průvodce Cenami a Cenovými Nabídkami</h3><p>Jak spočítat cenu, napsat cenovou nabídku, připravit údaje pro fakturu, požádat o zálohu a odpovědět zákazníkovi, který říká, že je to moc drahé.</p><div class="acciones"><a class="btn" href="../../expert-na-autoklice/m5ce1ypd7g/bonus-3-ceny-a-nabidky.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../expert-na-autoklice/m5ce1ypd7g/" target="_blank" rel="noopener">Otevřít →</a></div></div><div class="card"><img class="mini" src="tapa-bonus4-480.webp" alt="Jak Získat První Zákazníky" loading="lazy"><span class="n">Bonus 4</span><h3>Jak Získat První Zákazníky</h3><p>Jak o sobě dát vědět ve svém okolí, oslovit autoservisy, sbírat hodnocení, dobře zvládnout prvních 10 zakázek a držet se plánu na 30 dní.</p><div class="acciones"><a class="btn" href="../../expert-na-autoklice/x2ra6gvn4h/bonus-4-prvni-zakaznici.pdf" download>⬇ Stáhnout PDF</a><a class="ver" href="../../expert-na-autoklice/x2ra6gvn4h/" target="_blank" rel="noopener">Otevřít →</a></div></div></div></section>
+  <section class="sec"><h2>Další krok: kde začít</h2><ol class="pasos"><li>Stáhněte si do počítače nebo telefonu soubor Expert na Autoklíče a 4 bonusy.</li><li>Začněte modulem 1, „Stavba Moderního Autoklíče“: každou kartu přečtete za pár minut.</li><li>Před první zakázkou si přečtěte modul 8, „Práce v Souladu se Zákonem a Etikou“, a bonus „Sada Kontrolních Seznamů do Dílny“.</li><li>Vytiskněte si karty a kontrolní seznamy, které potřebujete, a dejte je do kufříku s nářadím.</li><li>Uložte si tento odkaz: váš přístup je doživotní.</li></ol></section>
+  <p class="foot">Pouze pro osobní použití. Sdílení a další prodej jsou zakázány.</p>
+</main>
 </body>
 </html>
